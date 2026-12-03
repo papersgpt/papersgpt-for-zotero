@@ -2,7 +2,7 @@
 
 ## AI Research Agent for Zotero — Deep Research, Whole-Library Search, Literature Radar & Multi-PDF Chat
 
-**PapersGPT** is a professional AI research tool for Zotero. Its newest capability, **Deep Research**, turns PapersGPT from a chat assistant into a research agent: give it a research question and it **plans the steps, executes them against your library, and iterates** — searching your whole Zotero library, reading the relevant PDFs, cross-checking papers, and writing up a cited summary. Under the hood it orchestrates the capabilities PapersGPT already had — local whole-library search, PDF reading, multi-paper comparison, Literature Radar — with an agent loop instead of a single prompt.
+**PapersGPT** is a professional AI research tool for Zotero. Its newest capability, **Deep Research**, turns PapersGPT from a chat assistant into a research agent, and it now supports the Chatgpt(codex) and Claude(Claude Code) agent harness: give it a research question and it **plans the steps, executes them against your library, and iterates** — searching your whole Zotero library, reading the relevant PDFs, cross-checking papers, and writing up a cited summary. Under the hood it orchestrates the capabilities PapersGPT already had — local whole-library search, PDF reading, multi-paper comparison, Literature Radar — with an agent loop instead of a single prompt.
 
 Beyond Deep Research, you can still chat with a single PDF, ask questions across your **entire library**, **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
 
