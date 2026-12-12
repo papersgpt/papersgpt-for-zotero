@@ -1,15 +1,16 @@
 # PapersGPT
 
-## AI Research Agent for Zotero — Deep Research, Whole-Library Search, Literature Radar & Multi-PDF Chat
+## Zotero AI Plugin & AI Research Agent — Chat with PDFs, Deep Research and Mobile Remote Control
 
-**PapersGPT** is a professional AI research tool for Zotero. Its newest capability, **Deep Research**, turns PapersGPT from a chat assistant into a research agent, and it now supports the Chatgpt(codex) and Claude(Claude Code) agent harness: give it a research question and it **plans the steps, executes them against your library, and iterates** — searching your whole Zotero library, reading the relevant PDFs, cross-checking papers, and writing up a cited summary. Under the hood it orchestrates the capabilities PapersGPT already had — local whole-library search, PDF reading, multi-paper comparison, Literature Radar — with an agent loop instead of a single prompt.
+**PapersGPT** is a Zotero AI plugin for researchers. In one AI agent, chat with a PDF or your entire Zotero library, explore complex questions with Deep Research, and send research tasks from your phone to PapersGPT running in desktop Zotero.
 
-Beyond Deep Research, you can still chat with a single PDF, ask questions across your **entire library**, **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
+**Deep Research** helps you investigate a question across your papers and prepare a report with citations to review. PapersGPT automatically uses an installed and signed-in Codex first, then Claude Code if Codex is unavailable; otherwise, its built-in agent handles the research. Model configuration, provider charges and account limits can still apply.
 
-It supports 30+ cloud LLMs (GPT-6.1, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
+Use the same agent for a quick question or a deeper investigation. You can also **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
 
-The latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v4.0.0/papersgpt-v4.0.0.xpi) supports the remote control of PapersGPT on the desktop via mobile phones, besides this, through its integration with the [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) app, allows you to chat with your pocket Zotero on iPhone. More details please see [docsagent.app](https://www.docsagent.app).
-- **Not yet available in mainland China or the EU** — the app can be downloaded and used in all other regions now.
+It supports 30+ cloud LLMs (GPT-6.2, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
+
+PapersGPT 4.0 lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
 
 <p align="center">
   <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v4.0.0/papersgpt-v4.0.0.xpi"><b>Download PapersGPT</b></a> ·
@@ -21,10 +22,12 @@ The latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/release
 
 | | |
 | :--- | :--- |
-| **What it is** | Professional AI research agent and plugin for Zotero — Deep Research agents that plan and execute multi-step investigations across your library, plus chat with PDFs, whole-library search, and new-paper tracking |
-| **Deep Research** | An agentic research mode (plan → search → read → verify → write) that orchestrates PapersGPT's library tools to answer complex questions with cited, step-by-step output |
+| **What it is** | Zotero AI plugin for Deep Research, PDF chat, whole-library questions and new-paper tracking |
+| **Deep Research** | Investigate complex questions across your research library and receive a report with citations to review |
+| **Agent support** | Automatically uses signed-in Codex, then Claude Code, or PapersGPT's built-in agent |
+| **Phone remote control** | Send tasks to PapersGPT running in Zotero on a reachable desktop computer |
 | **LLM support** | 30+ cloud models (GPT-6.1, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepSeek v4.1, Grok, GLM 5.3, Kimi k3…) · built-in local models · Ollama · custom OpenAI-compatible APIs |
-| **Privacy** | 100% local parsing, indexing and search; local LLMs run fully offline — your data never leaves your machine |
+| **Privacy** | Parsing, indexing and library search run locally; data sent to a cloud provider depends on the configured model and task |
 | **Scale (tested)** | 10,000 PDFs (42 GB, 170k pages) indexed in ~7 minutes; 19.5 ms average query time — [benchmark details](./benchmark.md) |
 | **Integrations** | Zotero MCP Server (Claude Desktop, Claude Code, Cursor, ChatGPT desktop…) · Ollama · Agent SKILL |
 | **Compatibility** | Zotero 7, 8, 9, 10 · macOS, Windows, Linux |
@@ -34,22 +37,17 @@ The latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/release
 
 ## Core Features
 
-### 1. Deep Research — an agent that plans and investigates your library
-Deep Research is a new agentic mode built on an agent harness — the same plan-act-observe loop that powers modern coding agents like Claude Code. Instead of answering in a single pass, it:
-
-1. **Plans** — breaks your research question into concrete steps: which searches to run, which papers to open, what to compare.
-2. **Acts** — executes those steps using PapersGPT's existing tools: whole-library search, PDF reading, multi-paper comparison, Literature Radar.
-3. **Iterates** — reads intermediate results and decides what to do next: refine a query, open another paper, follow a lead it found in your library.
-4. **Reports** — writes up the findings with click-to-jump citations, so every claim can be traced back to a paper.
+### 1. Deep Research — investigate questions across your Zotero library
+Give PapersGPT a research question and get help exploring your literature, comparing evidence and preparing a report with citations. It can automatically use your signed-in Codex or Claude Code installation, or its built-in agent when neither is available. [Explore Deep Research](https://www.papersgpt.com/en/blogs/zotero-codex-claude-deep-research).
 
 **Good fits:** surveying a subfield that spans your collection, reconciling contradictory results between papers, checking "what did we already know about X before 2023?", turning your own collection into a first-draft literature review.
 
-**Honest notes:** Deep Research works with what is in your library and the sources Literature Radar covers — it is not a general web-crawling agent. Complex questions can take several minutes, and as with any LLM workflow, a human review of the plan and citations still matters. It is new; expect it to improve quickly, and feedback is welcome.
+**Honest notes:** Available tools and sources depend on the selected agent and configuration. Complex questions can take several minutes; review the results and citations before relying on them.
 
 *"Go through my Cardiology collection, find where opinions differ on statin dosage for elderly patients, and summarize the positions with citations."*
 
 ### 2. Whole-Library Search — ask across every paper in your Zotero library
-PapersGPT indexes your entire Zotero library (thousands of PDFs) locally. Just ask in natural language and get answers based on **all** your papers — not just the one you have open. Works at 10,000+ paper scale, and serves as the retrieval backbone that Deep Research builds on.
+Ask questions across your entire Zotero library, not just the paper you have open. PapersGPT searches locally and helps you find relevant evidence across thousands of PDFs.
 
 ### 3. Literature Radar — discover & track new research
 Subscribe to your research topics and Literature Radar monitors **arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv, medRxiv** for you. New papers arrive as a daily digest inside Zotero, visualized against your existing collections — new research finds you, instead of you chasing databases. Queries go straight from your machine to the source APIs, with no relay server.
@@ -68,21 +66,22 @@ Every response — a quick chat answer or a long Deep Research report — includ
 ### 7. Zotero MCP Server & Agent Skills
 Turn your local Zotero knowledge base into a primary "skill" for agentic platforms — **Claude Desktop, Claude Code, Cursor, Windsurf, ChatGPT desktop** and any MCP-compatible client. Setup takes just a few clicks from the PapersGPT settings panel; with [mcp-zotero](https://github.com/docsagent/docsagent) you can even index and search your whole library **without launching Zotero**. See [MCP & SKILL Support](#-mcp--skill-support) below.
 
+### 8. Control PapersGPT in Desktop Zotero from Your Phone
+Send questions about a single paper or your whole library, or delegate research tasks to PapersGPT on your computer. The desktop computer and Zotero must remain running and reachable. The agent can also assist with tasks such as reproducing experiments or formatting a manuscript; results depend on your local environment and need human review. [Read the mobile remote control guide](https://www.papersgpt.com/en/blogs/remote-control-zotero-from-phone).
+
 ---
 
-## How It Works
+## Research with PapersGPT
 
-PapersGPT parses and indexes every PDF in your Zotero library **locally** — structure-aware, so headings, sections and tables stay meaningful.
-
-- **Chat mode:** your question retrieves the relevant passages across your library, your chosen LLM synthesizes an answer, and **click-to-jump citations** link back to the exact source papers.
-- **Deep Research mode:** the agent harness plans a multi-step investigation based on your query, then loops through search → read → verify against your local index and PDFs until it has enough to write a defensible, cited answer. You can follow the plan and each step as it runs, and stop it if it is heading the wrong way.
-- **Privacy:** parsing, indexing and searching happen on your machine. The original papers and their full text are never uploaded — only the passages a model needs, using the same retrieval path as chat.
+- **One research agent:** ask questions about a PDF, selected papers or your whole Zotero library, and explore bigger questions with Deep Research in the same conversation.
+- **Work remotely:** send tasks from your phone to PapersGPT running in desktop Zotero.
+- **Privacy and choice:** library processing and search happen locally. Cloud models and external agents may receive task data according to your selected provider and configuration.
 
 ---
 
 ## Performance at Scale
 
-PapersGPT's engine parses document structure directly, so a library of 100 or 10,000+ PDFs stays fast to query — with 100% of parsing, indexing and searching happening **locally**, even in Airplane Mode. Fast local retrieval is also what makes Deep Research practical: each step of an agent run queries the index in milliseconds, not seconds.
+Search large Zotero libraries locally. In our benchmark, a library of 10,000 PDFs was indexed in about 7 minutes, with a 19.5 ms average query time. See the report below for the test environment and details.
 
 | Library Size | Raw Data Size | Indexing Time | Avg. Query Time | Memory (RSS) | Index Size |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -115,16 +114,16 @@ Three ways to connect local LLMs:
 1. Download the latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v4.0.0/papersgpt-v4.0.0.xpi) (.xpi).
 2. Install it into Zotero. For more details, see the [PapersGPT Quickstart guide](https://www.papersgpt.com/quickstart).
 
-### Step 2: Choose Your Mode
+### Step 2: Ask Your Research Question
 
-- **Deep Research (new)** — open PapersGPT, switch to Deep Research, and give it a research question, e.g. *"Survey everything in my library about transformer interpretability and write a structured overview with citations."* Review the plan, let it run, then check the cited report.
+- **Deep Research** — open PapersGPT and ask a research question, e.g. *"Survey everything in my library about transformer interpretability and write a structured overview with citations."* No separate mode is needed; review the resulting report and citations.
 - **Chat with a Single PDF** — open a PDF from your library, then click <img width="24" height="24" alt="PapersGPT button in the Zotero PDF viewer toolbar" src="https://github.com/user-attachments/assets/5658ede0-131f-481c-93f0-b4072440524e" /> on the PDF viewer's top menu, or use the shortcut:
   - **macOS:** `Command + Enter` · **Windows:** `Ctrl + Enter`
 - **Chat with Multiple PDFs** — select multiple files or a collection in the main Zotero window (`Ctrl`+click on Windows, `Command`+click on Mac).
 - **Chat with the Entire Library** — check **"Search entire library"** in PapersGPT and it will retrieve relevant documents across the whole library and synthesize an answer.
 - **Literature Radar & AutoPilot** — subscribe to topics in Literature Radar, or set a research goal in AutoPilot and let it process a collection overnight.
 
-Then pick a model: any of the 30+ cloud LLMs (a built-in trial is included, no API key needed to start) or a built-in local model. See the [Models guide](https://www.papersgpt.com/models) for details.
+PapersGPT automatically uses an available signed-in Codex or Claude Code installation, or its built-in agent otherwise. Model options include cloud and local models; availability, configuration and costs depend on your setup. See the [Models guide](https://www.papersgpt.com/models) for details.
 
 ### Step 3: Ask, Save and Close
 
@@ -146,16 +145,22 @@ Then pick a model: any of the 30+ cloud LLMs (a built-in trial is included, no A
 ## FAQ
 
 ### What is Deep Research in PapersGPT?
-A new agentic mode: instead of answering in one pass, PapersGPT plans a multi-step investigation, executes it against your library (whole-library search, PDF reading, paper comparison), iterates on intermediate results, and produces a cited report. It is an agent harness on top of PapersGPT's existing research tools, not a separate product.
+Deep Research helps you investigate a research question across your Zotero library, compare evidence and prepare a report with citations to review.
 
-### How is Deep Research different from just chatting with my library?
-Chat answers a question in a single retrieval pass. Deep Research decomposes the question into steps, decides which papers to open, follows leads it finds along the way, and cross-checks before writing up. Use it for bigger, vaguer, multi-hop questions; for a quick factual query, regular chat is faster and cheaper.
+### Do I need to switch modes for Deep Research?
+No. Chat and Deep Research share the same PapersGPT agent. Ask a quick question or describe a broader investigation in the same interface; review the results and citations.
 
 ### Does Deep Research search the web?
-It works on **your library** and the sources Literature Radar covers (arXiv, PubMed, Semantic Scholar and others, via their public APIs). It is not a general web-browsing agent — that scope is what keeps results grounded in real papers and your data local.
+Deep Research can use library tools and available online sources. Web access and external tools depend on the selected agent and configuration. Review sources and citations before relying on a report.
+
+### Does PapersGPT use Codex or Claude Code automatically?
+Yes. If Codex is installed and signed in, PapersGPT uses it first. Otherwise it uses a signed-in Claude Code installation when available, or its built-in agent. Provider costs and account limits may apply.
+
+### Can I use PapersGPT in Zotero from my phone?
+Yes. PapersGPT 4.0 can send questions and research tasks from your phone to PapersGPT running in desktop Zotero. Your computer and Zotero must be running and reachable. This is separate from using a library copy in DocsAgent on iPhone. [Remote control guide](https://www.papersgpt.com/en/blogs/remote-control-zotero-from-phone).
 
 ### Can Deep Research run fully offline?
-Yes, with built-in local LLMs the whole loop — planning, retrieval, reading, writing — can run on your machine. For complex questions, stronger cloud reasoning models will generally produce better research plans.
+Local models can support offline research when configured locally and no online sources or cloud services are used. Available capabilities and results depend on the selected model and settings.
 
 ### What is PapersGPT?
 A professional AI research tool that runs inside Zotero: it indexes your library locally, so you can run Deep Research over it, chat with a single PDF, multiple papers, or the whole library — track new research with Literature Radar and batch-read collections with AutoPilot.
@@ -199,5 +204,5 @@ PapersGPT is designed for professionals in **Research, Legal and Finance** who h
 
 **Unlock Professional Capabilities** at [papersgpt.com](https://www.papersgpt.com) →
 
-> Don't just chat with your library. Let an agent investigate it. PapersGPT's Deep Research plans, searches and verifies across your entire Zotero library — with citations you can check.Zotero library — with citations you can check.
+> From quick questions to Deep Research, work with your Zotero library through one AI research agent — with citations you can check.
 
