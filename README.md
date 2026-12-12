@@ -105,7 +105,6 @@ Three ways to connect local LLMs:
 
 **Privacy by design:** parsing, indexing and searching all happen locally; local LLMs + local document processing keep confidential research, unpublished work and institutional-compliance material on your device.
 
---1
 
 ## Quickstart
 
