@@ -13,7 +13,7 @@ It supports 30+ cloud LLMs (GPT-6.3, Claude 5.5, Gemini 4, DeepSeek v4.1, MiniMa
 PapersGPT 4.0 lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
 
 <p align="center">
-  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v4.0.0/papersgpt-v4.0.0.xpi"><b>Download PapersGPT</b></a> ·
+  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi"><b>Download PapersGPT</b></a> ·
   <a href="https://www.papersgpt.com">Website</a> ·
   <a href="https://www.papersgpt.com/quickstart">Quickstart</a>
 </p>
@@ -110,7 +110,7 @@ Three ways to connect local LLMs:
 
 ### Step 1: Download and Install
 
-1. Download the latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v4.0.0/papersgpt-v4.0.0.xpi) (.xpi).
+1. Download the latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) (.xpi).
 2. Install it into Zotero. For more details, see the [PapersGPT Quickstart guide](https://www.papersgpt.com/quickstart).
 
 ### Step 2: Ask Your Research Question
