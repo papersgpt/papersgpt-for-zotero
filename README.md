@@ -1,28 +1,47 @@
 # PapersGPT
 
-## Zotero AI Plugin & AI Research Agent — Chat with PDFs, Deep Research and Mobile Remote Control
+## Zotero AI Plugin & Research Agent — PDF Sidebar Chat, OCR & Deep Research
 
-**PapersGPT** is a Zotero AI plugin for researchers. In one AI agent, chat with a PDF or your entire Zotero library, explore complex questions with Deep Research, and send research tasks from your phone to PapersGPT running in desktop Zotero.
+**PapersGPT** is a Zotero AI plugin and research assistant for reading papers where you already work. **New in PapersGPT 5.0:** chat with a PDF in Zotero's right sidebar, use OCR for AI-assisted reading of a specific page, and get help understanding selected text — without switching to a separate chat app.
+
+Go from understanding one passage to investigating your entire Zotero library: ask questions across papers, explore complex topics with **Deep Research**, and send research tasks from your phone to PapersGPT running in desktop Zotero.
 
 **Deep Research** helps you investigate a question across your papers and prepare a report with citations to review. PapersGPT automatically uses an installed and signed-in Codex first, then Claude Code if Codex is unavailable; otherwise, its built-in agent handles the research. Model configuration, provider charges and account limits can still apply.
 
 Use the same agent for a quick question or a deeper investigation. You can also **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
 
-It supports 30+ cloud LLMs (GPT-6.3, Claude 5.5, Gemini 4, DeepSeek v4.1, MiniMax M4, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
+It supports 30+ cloud LLMs (GPT-6.2, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
 
-PapersGPT 4.0 lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
+PapersGPT lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
 
 <p align="center">
-  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi"><b>Download PapersGPT</b></a> ·
+  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi"><b>Download PapersGPT 5.0.0</b></a> ·
   <a href="https://www.papersgpt.com">Website</a> ·
   <a href="https://www.papersgpt.com/quickstart">Quickstart</a>
 </p>
+
+## What's New in PapersGPT 5.0 — Read Papers with AI Inside Zotero
+
+**Keep the paper in view. Ask about the passage, the page or the whole PDF.** PapersGPT 5.0 brings AI-assisted PDF reading into your Zotero reading workflow:
+
+- **PDF chat in the right sidebar:** the single-paper chat interface now lives in Zotero's right sidebar, so you can read the paper and follow the conversation side by side.
+- **Page-level OCR reading:** use OCR to bring a specific PDF page into an AI-assisted reading conversation. Focus your question on the page you are studying, rather than asking only about the whole document.
+- **AI-assisted reading of selected text:** select a passage and ask for help understanding it. Try asking for a plain-language explanation of a dense paragraph or clarification of an unfamiliar term.
+
+**Try it while reading:** “Explain this passage in plain language.” · “What is the main point of this page?” · “Which assumptions does this paragraph rely on?”
+
+From close reading to an **AI research agent**: use sidebar chat for the paper in front of you, then turn to whole-library questions or Deep Research when your question spans multiple papers. Existing Codex, Claude Code and built-in agent support remains available.
+
+OCR and AI output can contain errors. Check explanations against the original PDF; provider usage and data handling depend on your selected configuration.
+
+[Download PapersGPT 5.0.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) · [Release notes](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.0.0) · [Installation guide](https://www.papersgpt.com/quickstart)
 
 ## PapersGPT at a Glance
 
 | | |
 | :--- | :--- |
-| **What it is** | Zotero AI plugin for Deep Research, PDF chat, whole-library questions and new-paper tracking |
+| **What it is** | Zotero AI plugin for AI-assisted PDF reading, Deep Research, whole-library questions and new-paper tracking |
+| **New in 5.0** | Right-sidebar PDF chat · page-level OCR reading · AI-assisted reading of selected text |
 | **Deep Research** | Investigate complex questions across your research library and receive a report with citations to review |
 | **Agent support** | Automatically uses signed-in Codex, then Claude Code, or PapersGPT's built-in agent |
 | **Phone remote control** | Send tasks to PapersGPT running in Zotero on a reachable desktop computer |
@@ -105,19 +124,22 @@ Three ways to connect local LLMs:
 
 **Privacy by design:** parsing, indexing and searching all happen locally; local LLMs + local document processing keep confidential research, unpublished work and institutional-compliance material on your device.
 
+--1
 
 ## Quickstart
 
 ### Step 1: Download and Install
 
-1. Download the latest [PapersGPT](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) (.xpi).
+1. Download [PapersGPT 5.0.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) (.xpi).
 2. Install it into Zotero. For more details, see the [PapersGPT Quickstart guide](https://www.papersgpt.com/quickstart).
 
 ### Step 2: Ask Your Research Question
 
 - **Deep Research** — open PapersGPT and ask a research question, e.g. *"Survey everything in my library about transformer interpretability and write a structured overview with citations."* No separate mode is needed; review the resulting report and citations.
-- **Chat with a Single PDF** — open a PDF from your library, then click <img width="24" height="24" alt="PapersGPT button in the Zotero PDF viewer toolbar" src="https://github.com/user-attachments/assets/5658ede0-131f-481c-93f0-b4072440524e" /> on the PDF viewer's top menu, or use the shortcut:
+- **Chat with a Single PDF** — open a PDF from your library and chat in Zotero's right sidebar. Click <img width="24" height="24" alt="PapersGPT button in the Zotero PDF viewer toolbar" src="https://github.com/user-attachments/assets/5658ede0-131f-481c-93f0-b4072440524e" /> on the PDF viewer's top menu, or use the shortcut:
   - **macOS:** `Command + Enter` · **Windows:** `Ctrl + Enter`
+- **Read a Specific Page with OCR** — use the page-level OCR reading feature to ask about the PDF page you want to understand.
+- **Understand Selected Text** — select text in the PDF and use AI-assisted reading to ask about that passage.
 - **Chat with Multiple PDFs** — select multiple files or a collection in the main Zotero window (`Ctrl`+click on Windows, `Command`+click on Mac).
 - **Chat with the Entire Library** — check **"Search entire library"** in PapersGPT and it will retrieve relevant documents across the whole library and synthesize an answer.
 - **Literature Radar & AutoPilot** — subscribe to topics in Literature Radar, or set a research goal in AutoPilot and let it process a collection overnight.
@@ -128,7 +150,7 @@ PapersGPT automatically uses an available signed-in Codex or Claude Code install
 
 - Use the built-in prompts for common tasks: Summary, Background, Literature review, Theoretical frameworks, Future directions — or type any question directly (or hand a bigger question to Deep Research).
 - Save the key insights from your conversation — or the full Deep Research report — into your Zotero notes.
-- When you are finished, click the red cross (X) button to exit the PapersGPT window.
+- When you are finished, close the PapersGPT sidebar or chat window to return to reading.
 
 ---
 
@@ -142,6 +164,15 @@ PapersGPT automatically uses an available signed-in Codex or Claude Code install
 - Users of OpenAI, Claude, Cursor, Claude Code, CodeX or Gemini CLI apps can directly copy and load the [SKILL](papersgpt-for-zotero/SKILL.md).
 
 ## FAQ
+
+### How can I chat with a PDF in Zotero's sidebar?
+Install PapersGPT 5.0.0 and open a PDF in Zotero. The single-PDF chat interface appears in the right sidebar, keeping your paper and AI conversation side by side.
+
+### Can I use OCR to ask AI about a specific PDF page?
+Yes. PapersGPT 5.0 supports AI-assisted reading of a specific PDF page using OCR. Use it to focus a question on that page, and verify the OCR and explanation against the original document.
+
+### Can AI explain selected text in a Zotero PDF?
+Yes. PapersGPT 5.0 supports AI-assisted reading of selected text. Select a passage and ask for an explanation, clarification of terminology or help understanding the argument in context.
 
 ### What is Deep Research in PapersGPT?
 Deep Research helps you investigate a research question across your Zotero library, compare evidence and prepare a report with citations to review.
