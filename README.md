@@ -10,19 +10,19 @@ Go from understanding one passage to investigating your entire Zotero library: a
 
 Use the same agent for a quick question or a deeper investigation. You can also **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
 
-It supports 30+ cloud LLMs (GPT-6.2, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
+It supports 30+ cloud LLMs (GPT-6.3, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
 
 PapersGPT lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
 
 <p align="center">
-  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi"><b>Download PapersGPT 5.0.0</b></a> ·
+  <a href="https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.1.0/papersgpt-v5.1.0.xpi"><b>Download PapersGPT 5.1.0</b></a> ·
   <a href="https://www.papersgpt.com">Website</a> ·
   <a href="https://www.papersgpt.com/quickstart">Quickstart</a>
 </p>
 
-## What's New in PapersGPT 5.0 — Read Papers with AI Inside Zotero
+## What's New in PapersGPT 5.0.0 — Read Papers with AI Inside Zotero
 
-**Keep the paper in view. Ask about the passage, the page or the whole PDF.** PapersGPT 5.0 brings AI-assisted PDF reading into your Zotero reading workflow:
+**Keep the paper in view. Ask about the passage, the page or the whole PDF.** PapersGPT 5.0.0 brings AI-assisted PDF reading into your Zotero reading workflow:
 
 - **PDF chat in the right sidebar:** the single-paper chat interface now lives in Zotero's right sidebar, so you can read the paper and follow the conversation side by side.
 - **Page-level OCR reading:** use OCR to bring a specific PDF page into an AI-assisted reading conversation. Focus your question on the page you are studying, rather than asking only about the whole document.
@@ -34,7 +34,7 @@ From close reading to an **AI research agent**: use sidebar chat for the paper i
 
 OCR and AI output can contain errors. Check explanations against the original PDF; provider usage and data handling depend on your selected configuration.
 
-[Download PapersGPT 5.0.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) · [Release notes](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.0.0) · [Installation guide](https://www.papersgpt.com/quickstart)
+[Download PapersGPT 5.1.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.1.0/papersgpt-v5.1.0.xpi) · [Release notes](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0) · [Installation guide](https://www.papersgpt.com/quickstart)
 
 ## PapersGPT at a Glance
 
@@ -45,7 +45,7 @@ OCR and AI output can contain errors. Check explanations against the original PD
 | **Deep Research** | Investigate complex questions across your research library and receive a report with citations to review |
 | **Agent support** | Automatically uses signed-in Codex, then Claude Code, or PapersGPT's built-in agent |
 | **Phone remote control** | Send tasks to PapersGPT running in Zotero on a reachable desktop computer |
-| **LLM support** | 30+ cloud models (GPT-6.1, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepSeek v4.1, Grok, GLM 5.3, Kimi k3…) · built-in local models · Ollama · custom OpenAI-compatible APIs |
+| **LLM support** | 30+ cloud models (GPT-6.3, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepSeek v4.1, Grok, GLM 5.4, Kimi k3…) · built-in local models · Ollama · custom OpenAI-compatible APIs |
 | **Privacy** | Parsing, indexing and library search run locally; data sent to a cloud provider depends on the configured model and task |
 | **Scale (tested)** | 10,000 PDFs (42 GB, 170k pages) indexed in ~7 minutes; 19.5 ms average query time — [benchmark details](./benchmark.md) |
 | **Integrations** | Zotero MCP Server (Claude Desktop, Claude Code, Cursor, ChatGPT desktop…) · Ollama · Agent SKILL |
@@ -130,7 +130,7 @@ Three ways to connect local LLMs:
 
 ### Step 1: Download and Install
 
-1. Download [PapersGPT 5.0.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.0.0/papersgpt-v5.0.0.xpi) (.xpi).
+1. Download [PapersGPT 5.1.0](https://github.com/papersgpt/papersgpt-for-zotero/releases/download/papersgpt-v5.1.0/papersgpt-v5.1.0.xpi) (.xpi).
 2. Install it into Zotero. For more details, see the [PapersGPT Quickstart guide](https://www.papersgpt.com/quickstart).
 
 ### Step 2: Ask Your Research Question
