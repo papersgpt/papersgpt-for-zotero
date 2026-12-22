@@ -10,7 +10,7 @@ Go from understanding one passage to investigating your entire Zotero library: a
 
 Use the same agent for a quick question or a deeper investigation. You can also **discover and track new research** with Literature Radar, **compare multiple papers side-by-side**, and let **AutoPilot** batch-read collections overnight, with structured results saved directly into Zotero Notes.
 
-It supports 30+ cloud LLMs (GPT-6.3, Claude 5.5, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
+It supports 30+ cloud LLMs (GPT-6.3, Claude 5.6, Gemini 4, DeepSeek v4.1, Grok…), built-in local models that run fully offline, or your own API key. **Quick to start:** a built-in trial of cloud AI chats — no API key needed.
 
 PapersGPT lets you send tasks from your phone to PapersGPT in desktop Zotero. Your computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. Separately, [DocsAgent](https://apps.apple.com/us/app/docsagent/id6829574595) offers a pocket Zotero library on iPhone without a remote computer running. More details: [docsagent.app](https://www.docsagent.app).
 
@@ -45,7 +45,7 @@ OCR and AI output can contain errors. Check explanations against the original PD
 | **Deep Research** | Investigate complex questions across your research library and receive a report with citations to review |
 | **Agent support** | Automatically uses signed-in Codex, then Claude Code, or PapersGPT's built-in agent |
 | **Phone remote control** | Send tasks to PapersGPT running in Zotero on a reachable desktop computer |
-| **LLM support** | 30+ cloud models (GPT-6.3, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepSeek v4.1, Grok, GLM 5.4, Kimi k3…) · built-in local models · Ollama · custom OpenAI-compatible APIs |
+| **LLM support** | 30+ cloud models (GPT-6.3, Claude Fable 5.2, Claude 5.6, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepSeek v4.1, Grok, GLM 5.4, Kimi k3…) · built-in local models · Ollama · custom OpenAI-compatible APIs |
 | **Privacy** | Parsing, indexing and library search run locally; data sent to a cloud provider depends on the configured model and task |
 | **Scale (tested)** | 10,000 PDFs (42 GB, 170k pages) indexed in ~7 minutes; 19.5 ms average query time — [benchmark details](./benchmark.md) |
 | **Integrations** | Zotero MCP Server (Claude Desktop, Claude Code, Cursor, ChatGPT desktop…) · Ollama · Agent SKILL |
